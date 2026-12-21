@@ -59,6 +59,22 @@ Object-Oriented Design, Modular Architecture, Clean Code, Unit & Integration Tes
 
 ## Featured Projects
 
+## Engineering standards
+
+The featured projects are being maintained with a consistent release baseline:
+
+- reproducible local setup and explicit runtime dependencies
+- automated tests and compilation/lint checks on pull requests
+- small, reviewable changes merged through pull requests
+- documented model limitations, data sources, and evaluation metrics
+
+Recent quality work:
+
+- [AI Fitness Coach](https://github.com/AbdulHannanAkbarSandhu/ai-fitness-coach/pull/1): authenticated API baseline and CI
+- [Tic Tac Toe AI](https://github.com/AbdulHannanAkbarSandhu/Tic_Tac_Toe_AI/pull/1): minimax regression tests and CI
+- [Customer Churn Predictor](https://github.com/AbdulHannanAkbarSandhu/churn-predictor-app/pull/1): tested feature encoding and CI
+- [Food Classification](https://github.com/AbdulHannanAkbarSandhu/Food-Classification/pull/1): class-metadata validation and CI
+
 [![AI Fitness Coach](https://img.shields.io/badge/-AI%20Fitness%20Coach-blue?logo=github)](https://github.com/AbdulHannanAkbarSandhu/ai-fitness-coach)
 **Full-Stack AI Fitness Coach**  
 A production-oriented AI coaching platform using a multi-agent architecture to deliver personalized fitness and wellness guidance. Built with a FastAPI backend and Retrieval-Augmented Generation (RAG) powered by vector search over user data. Deployed with automated CI/CD pipelines and a cloud-hosted React frontend.
@@ -86,4 +102,3 @@ A machine learning application for predicting customer churn using ensemble mode
 [![Game AI](https://img.shields.io/badge/-Game%20AI-lightgrey?logo=github)](https://github.com/AbdulHannanAkbarSandhu/Tic_Tac_Toe_AI)
 **Tic Tac Toe AI**  
 An intelligent game-playing agent implemented using the minimax algorithm with alpha-beta pruning. Focuses on optimal decision-making, game state evaluation, and interactive gameplay logic.
-
